@@ -9,7 +9,7 @@ An interactive tic-tac-toe game playable between two users or against the comput
 * Win/draw detection
 * Interactive UI
 
-## Tech
+## TechStack
 
 HTML, CSS, JavaScript
 
